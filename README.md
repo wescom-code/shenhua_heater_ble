@@ -38,7 +38,7 @@
 </div>
 
 ## 安裝方式
-<a href="https://my.home-assistant.io/redirect/hacs_repository/?category=integration">
+<a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=wescom-code&repository=shenhua_heater_ble&category=integration">
   <img src="https://my.home-assistant.io/badges/hacs_repository.svg" alt="Open in HACS">
 </a>
 <a href="https://my.home-assistant.io/redirect/config_flow_start/?domain=shenhua_heater_ble">
