@@ -2,17 +2,21 @@
 
 [English](README_en.md) | 繁體中文
 
+[![version](https://img.shields.io/github/manifest-json/v/wescom-code/shenhua_heater_ble?filename=custom_components%2Fshenhua_heater_ble%2Fmanifest.json)](https://github.com/wescom-code/shenhua_heater_ble/releases/latest)
+[![releases](https://img.shields.io/github/downloads/wescom-code/shenhua_heater_ble/total)](https://github.com/wescom-code/shenhua_heater_ble/releases)
+[![stars](https://img.shields.io/github/stars/wescom-code/shenhua_heater_ble)](https://github.com/wescom-code/shenhua_heater_ble/stargazers)
+[![issues](https://img.shields.io/github/issues/wescom-code/shenhua_heater_ble)](https://github.com/wescom-code/shenhua_heater_ble/issues)
 [![HACS](https://img.shields.io/badge/HACS-Default-orange.svg)](https://hacs.xyz)
 
-<img src="https://github.com/user-attachments/assets/6dd929aa-aff9-4365-8166-99f6d5d6b0a9" alt="Shenhua Heater banner" style="max-height:128px;" />
+<img src="https://github.com/user-attachments/assets/5e20b236-603f-4f7a-a65e-38c98d9c9cfa" alt="Shenhua Heater banner" style="max-height:128px;" />
 
-本專案為 Home Assistant 的自訂整合（Custom Integration），透過本地藍牙（Bluetooth Low Energy）控制神華 (Shenhua) 及相容之公版藍牙模組智慧取暖器。
+本專案為 Home Assistant 的自訂整合（Custom Integration），透過本地藍牙（Bluetooth Low Energy）控制申花 (Shenhua) 及相容微信小程序「智能語音取暖器」之公版藍牙模組智慧取暖器。
 
 <p>
-  <img src="https://github.com/user-attachments/assets/eb2f80e3-1b3b-4154-a370-667702e9f138" height="128" />
-  <img src="https://github.com/user-attachments/assets/888dd4d1-a02e-4bd9-883f-f70089909cd4" height="128" />
-  <img src="https://github.com/user-attachments/assets/131632ca-c77f-4f47-bb2d-3f111b45f96c" height="128" />
-  <img src="https://github.com/user-attachments/assets/85c20ef3-a5f5-4803-a33b-a4a6f0a0eb29" height="128" />
+  <img src="https://github.com/user-attachments/assets/28210625-d97c-47a8-801d-04f7a8b98b59" height="128" />
+  <img src="https://github.com/user-attachments/assets/90dc4209-20e3-43de-af1d-18977ce7aa2b" height="128" />
+  <img src="https://github.com/user-attachments/assets/021e7600-d84f-4ca6-9c49-e0b17e558db5" height="128" />
+  <img src="https://github.com/user-attachments/assets/f0ed8380-611b-4389-9496-29e69f60e7b4" height="128" />
 </p>
 
 ## 功能特點
@@ -28,9 +32,9 @@
   * **計時器 (Number)**：支援「定時關機」(開機時可用，上限 12h) 的滑桿設定與狀態即時同步。
 
 <div>
-  <img src="https://github.com/user-attachments/assets/7a006ded-1f79-4a58-bbcd-ceda07d537e2" alt="HA Screenshot 1" height="360" />
-  <img src="https://github.com/user-attachments/assets/cb835d94-5b98-49d7-83a1-1a6e02aeb30d" alt="HA Screenshot 2" height="360" />
-  <img src="https://github.com/user-attachments/assets/0611f180-f7c2-430e-98b1-8b3f4647e2ed" alt="HA Screenshot 3" height="360" />
+  <img src="https://github.com/user-attachments/assets/22398d1f-a1b0-422b-9f05-93418c0859a5" alt="HA Screenshot 1" height="360" />
+  <img src="https://github.com/user-attachments/assets/6c3497c0-fc44-484b-9b95-e6cc6792b4b3" alt="HA Screenshot 2" height="360" />
+  <img src="https://github.com/user-attachments/assets/89c32a11-ca72-4874-b6bf-e26578be585b" alt="HA Screenshot 3" height="360" />
 </div>
 
 ## 安裝方式
@@ -56,7 +60,7 @@
 ## 設置方式
 
 1. 進入 Home Assistant 的 **設定** -> **裝置與服務**。
-2. 點擊 **新增整合**，搜尋 `Shenhua Heater`。
+2. 點擊 **新增整合**，搜尋 `Shenhua Heater BLE`。
 3. 系統將自動搜尋附近支援的藍牙設備，請從下拉選單中選擇您的取暖器。
 4. 點擊送出完成配對。
 
