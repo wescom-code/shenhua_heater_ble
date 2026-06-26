@@ -1,0 +1,7 @@
+{
+  "name": "Shenhua Heater BLE",
+  "render_readme": true,
+  "file_name": "shenhua_heater_ble",
+  "iot_class": "Local Push",
+  "domain": "shenhua_heater_ble"
+}

@@ -1,0 +1,55 @@
+{
+  "entity": {
+    "switch": {
+      "child_lock": {
+        "name": "童锁"
+      },
+      "humidify": {
+        "name": "加湿"
+      },
+      "anion": {
+        "name": "负离子"
+      },
+      "left_right": {
+        "name": "左右摆风"
+      },
+      "up_down": {
+        "name": "上下摆风"
+      },
+      "eco_mode": {
+        "name": "节能模式"
+      },
+      "smart_mode": {
+        "name": "智能模式"
+      }
+    },
+    "light": {
+      "flame": {
+        "name": "火焰灯"
+      },
+      "light": {
+        "name": "显示灯"
+      },
+      "screen": {
+        "name": "屏幕"
+      }
+    },
+    "number": {
+      "timer": {
+        "name": "定时关机"
+      }
+    },
+    "climate": {
+      "shenhua_climate": {
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "low_heat": "低温",
+              "high_heat": "高温"
+            }
+          }
+        }
+      }
+    }
+  }
+}

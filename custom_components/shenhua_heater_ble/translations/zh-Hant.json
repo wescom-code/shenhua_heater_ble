@@ -1,0 +1,55 @@
+{
+  "entity": {
+    "switch": {
+      "child_lock": {
+        "name": "童鎖"
+      },
+      "humidify": {
+        "name": "加濕"
+      },
+      "anion": {
+        "name": "負離子"
+      },
+      "left_right": {
+        "name": "左右擺風"
+      },
+      "up_down": {
+        "name": "上下擺風"
+      },
+      "eco_mode": {
+        "name": "節能模式"
+      },
+      "smart_mode": {
+        "name": "智能模式"
+      }
+    },
+    "light": {
+      "flame": {
+        "name": "火焰燈"
+      },
+      "light": {
+        "name": "顯示燈"
+      },
+      "screen": {
+        "name": "螢幕"
+      }
+    },
+    "number": {
+      "timer": {
+        "name": "定時關機"
+      }
+    },
+    "climate": {
+      "shenhua_climate": {
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "low_heat": "低溫",
+              "high_heat": "高溫"
+            }
+          }
+        }
+      }
+    }
+  }
+}

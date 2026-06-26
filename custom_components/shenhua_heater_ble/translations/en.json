@@ -1,0 +1,55 @@
+{
+  "entity": {
+    "switch": {
+      "child_lock": {
+        "name": "Child Lock"
+      },
+      "humidify": {
+        "name": "Humidifier"
+      },
+      "anion": {
+        "name": "Anion"
+      },
+      "left_right": {
+        "name": "Oscillate Left/Right"
+      },
+      "up_down": {
+        "name": "Oscillate Up/Down"
+      },
+      "eco_mode": {
+        "name": "Eco Mode"
+      },
+      "smart_mode": {
+        "name": "Smart Mode"
+      }
+    },
+    "light": {
+      "flame": {
+        "name": "Flame"
+      },
+      "light": {
+        "name": "Display Light"
+      },
+      "screen": {
+        "name": "Screen"
+      }
+    },
+    "number": {
+      "timer": {
+        "name": "Timer"
+      }
+    },
+    "climate": {
+      "shenhua_climate": {
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "low_heat": "Low Heat",
+              "high_heat": "High Heat"
+            }
+          }
+        }
+      }
+    }
+  }
+}
